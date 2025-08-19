@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - LA FORCE VERTE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+        <div class="logo">
+            <a href="index.html">LA FORCE VERTE</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+            <li><a href="equipe.html">L'Équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+</nav>
+    <header class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes à votre écoute pour toute question, partenariat ou opportunité.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section contact-section">
+            <div class="container">
+                <div class="contact-info">
+                    <h3>Informations de contact</h3>
+                    <p>Pour le moment, vous pouvez nous contacter directement par e-mail ou via nos réseaux sociaux.</p>
+                    <ul>
+                        <li><strong>E-mail :</strong> contact@laforceverte.com</li>
+                        <li><strong>Téléphone :</strong> +225 0701729024 </li>
+                        <li><strong>Adresse :</strong> Abidjan, côte d'ivoire</li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-placeholder">
+                    <h3>Formulaire de contact</h3>
+                    <p>Pour l'instant, nous avons mis en place un simple placeholder. Vous devrez ajouter un formulaire de contact fonctionnel plus tard, nécessitant du PHP ou un service tiers.</p>
+                    <form action="#">
+                        <div class="form-group">
+                            <label for="name">Votre nom</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Votre e-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Votre message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>DESIGN SPRINT UNIVERSITAIRE 2025</p>
+        </div>
+    </footer>
+  <script>
+    const burgerMenu = document.querySelector('.burger-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    burgerMenu.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Équipe - LATEX+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+        <div class="logo">
+            <a href="index.html">LA FORCE VERTE</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+            <li><a href="equipe.html">L'Équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+</nav>
+    <header class="page-header">
+        <div class="container">
+            <h1>L'Équipe et les Partenaires</h1>
+            <p>Découvrez les personnes qui donnent vie au projet LA FORCE VERTE et les structures qui nous soutiennent.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section team-section">
+            <div class="container">
+                <h2>L'Équipe</h2>
+                <div class="team-list">
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Seri Kanon Junior" class="member-photo">
+                        <h3>Seri Kanon Junior</h3>
+                        <p class="member-role">Chef d’équipe</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Djaya Kevin Christ Leevann" class="member-photo">
+                        <h3>Djaya Kevin Christ Leevann</h3>
+                        <p class="member-role">Graphiste</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Yao Loukou Tsadok" class="member-photo">
+                        <h3>Yao Loukou Tsadok</h3>
+                        <p class="member-role">Agent commercial</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Yao Ekouhn Sarah Ashley" class="member-photo">
+                        <h3>Yao Ekouhn Sarah Ashley</h3>
+                        <p class="member-role">Chef de projet</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Miessan Affoue Lynda" class="member-photo">
+                        <h3>Miessan Affoue Lynda</h3>
+                        <p class="member-role">Agent de terrain</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Konate Kany Sakina" class="member-photo">
+                        <h3>Konate Kany Sakina</h3>
+                        <p class="member-role">Informaticienne</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://via.placeholder.com/150" alt="Doumbia Fonon Adama" class="member-photo">
+                        <h3>Doumbia Fonon Adama</h3>
+                        <p class="member-role">Marketeur digital</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section partners-section">
+            <div class="container">
+                <h2>Nos Structures de Soutien et Partenaires</h2>
+                <div class="partners-list">
+                    <div class="partner-item">
+                        <img src="https://via.placeholder.com/200x100" alt="CDC-CI Capital" class="partner-logo">
+                        <p>Caisse de dépôt et de consignation de Côte-d'Ivoire (CDC-CI)</p>
+                    </div>
+                    <div class="partner-item">
+                        <img src="https://via.placeholder.com/200x100" alt="ORANGE FAB" class="partner-logo">
+                        <p>ORANGE FAB</p>
+                    </div>
+                    <div class="partner-item">
+                        <img src="https://via.placeholder.com/200x100" alt="IDH" class="partner-logo">
+                        <p>IDH (Partenaire technique et commercial)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>DESIGN SPRINT UNIVERSITAIRE 2025</p>
+        </div>
+    </footer>
+  <script>
+    const burgerMenu = document.querySelector('.burger-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    burgerMenu.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

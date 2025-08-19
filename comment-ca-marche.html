@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment ça Marche ? - LATEX+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+ <nav class="navbar">
+    <div class="container">
+        <div class="logo">
+            <a href="index.html">LA FORCE VERTE</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+            <li><a href="equipe.html">L'Équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+</nav>
+    <header class="page-header">
+        <div class="container">
+            <h1>Comment ça fonctionne ?</h1>
+            <p>Notre solution est un processus simple et efficace pour la production de latex de qualité.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section how-it-works-section">
+            <div class="container">
+                <div class="step-list">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h3>Identification</h3>
+                        <p>Identification des planteurs.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h3>Géolocalisation</h3>
+                        <p>Géolocalisation pour connaître la superficie de la plantation.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h3>Transcription des données</h3>
+                        <p>Transcription des données sur une carte et positionnement en fonction des forêts classées.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">4</div>
+                        <h3>Pesée</h3>
+                        <p>Pesée des produits.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">5</div>
+                        <h3>Calendrier cultural</h3>
+                        <p>Formulation d’un calendrier cultural grâce à une intelligence artificielle (IA) pour le suivi de chaque étape de l’itinéraire technique.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">6</div>
+                        <h3>Notifications</h3>
+                        <p>Envoi de notifications de message de formation, de tâche à faire aux producteurs hors connexion.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">7</div>
+                        <h3>Suivi sur le terrain</h3>
+                        <p>Visite régulière de l’équipe sur le terrain.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">8</div>
+                        <h3>Traçabilité</h3>
+                        <p>Création d’un QR CODE pour la distinction des lots de chaque producteur.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">9</div>
+                        <h3>Livraison</h3>
+                        <p>Livraison à l’usine.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>DESIGN SPRINT UNIVERSITAIRE 2025</p>
+        </div>
+    </footer>
+  <script>
+    const burgerMenu = document.querySelector('.burger-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    burgerMenu.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

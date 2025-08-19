@@ -1,0 +1,406 @@
+/* Styles de base */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 2rem;
+}
+
+.section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #2e8b57; /* Vert pour les titres */
+    margin-bottom: 1rem;
+}
+
+/* Section d'introduction (hero) */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('hero-background.jpg') no-repeat center center/cover;
+    color: #fff;
+    padding: 10rem 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #ff9900; /* Orange pour le titre principal */
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-top: -1rem;
+    color: #fff;
+}
+
+.hero .slogan {
+    font-size: 1.5rem;
+    margin: 2rem 0;
+    color: #fff;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #2e8b57;
+    color: #fff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #ff9900;
+}
+
+/* Section "Problèmes" */
+.probleme-section {
+    background: #fff;
+}
+
+.problemes-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.probleme-item {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1 1 200px; /* Flexibilité pour le responsive */
+}
+
+/* Section "Solution" */
+.solution-section {
+    background: #e9f5e9; /* Une couleur verte claire */
+}
+
+.solution-intro {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.solution-points ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    max-width: 800px;
+    margin: auto;
+}
+
+.solution-points li {
+    background: #fff;
+    margin-bottom: 1rem;
+    padding: 1rem 1.5rem;
+    border-left: 5px solid #ff9900; /* Barre orange */
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Section "Call to Action" */
+.cta-section {
+    background: #2e8b57;
+    color: #fff;
+}
+
+.cta-section h2 {
+    color: #fff;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+/* Media Queries pour le responsive */
+@media (max-width: 768px) {
+    .hero {
+        padding: 6rem 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero .slogan {
+        font-size: 1.2rem;
+    }
+}
+/* Styles pour la page "Comment ça marche" */
+.page-header {
+    background-color: #2e8b57;
+    color: #fff;
+    text-align: center;
+    padding: 4rem 0 2rem;
+}
+
+.how-it-works-section {
+    background: #fff;
+}
+
+.step-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+
+.step-item {
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    max-width: 600px;
+    position: relative;
+    padding-left: 6rem; /* Espace pour le numéro d'étape */
+}
+
+.step-number {
+    position: absolute;
+    left: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ff9900;
+    color: #fff;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .step-item {
+        padding-left: 1.5rem;
+        padding-top: 4rem;
+    }
+    .step-number {
+        top: 1.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+/* Styles pour la page "L'Équipe" */
+.team-section, .partners-section {
+    background: #fff;
+}
+
+.team-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.team-member {
+    background: #f4f4f4;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 200px;
+}
+
+.member-photo {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #ff9900;
+}
+
+.member-role {
+    color: #555;
+    font-weight: bold;
+}
+
+.partners-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.partner-item {
+    text-align: center;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.partner-logo {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .team-member, .partner-item {
+        width: 100%;
+    }
+}
+/* Styles pour la page "Contact" */
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.contact-info, .contact-form-placeholder {
+    flex: 1;
+    min-width: 300px;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info li {
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Pour que le padding n'augmente pas la taille */
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+/* Styles pour la barre de navigation */
+.navbar {
+    background: #fff;
+    color: #333;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: #2e8b57;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff9900;
+}
+
+.burger-menu {
+    display: none; /* Cache le menu burger sur les grands écrans */
+    cursor: pointer;
+}
+
+.burger-menu .bar {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+}
+
+/* Styles pour le responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background: #fff;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .nav-links li {
+        padding: 1rem 0;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+}

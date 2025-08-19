@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Force Verte - LATEX+</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   <nav class="navbar">
+    <div class="container">
+        <div class="logo">
+            <a href="index.html">LA FORCE VERTE</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="comment-ca-marche.html">Comment ça marche ?</a></li>
+            <li><a href="equipe.html">L'Équipe</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="burger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+</nav>
+    <header class="hero">
+        <div class="container">
+            <h1>LA FORCE VERTE</h1>
+            <h2>PITCH DECK </h2>
+            <p class="slogan">LATEX+ : Pour un secteur hévéa plus dynamique </p>
+            <a href="#solution" class="cta-button">Découvrez notre solution</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="probleme" class="section probleme-section">
+            <div class="container">
+                <h2>Quels sont les problèmes identifiés ? </h2>
+                <div class="problemes-list">
+                    <div class="probleme-item">
+                        <p>Non-respect de l’itinéraire technique de suivi de la production </p>
+                    </div>
+                    <div class="probleme-item">
+                        <p>Manque de traçabilité pour les producteurs individuels </p>
+                    </div>
+                    <div class="probleme-item">
+                        <p>Mauvaise qualité du latex </p>
+                    </div>
+                    <div class="probleme-item">
+                        <p>Peu de formation et suivi de terrain </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="solution" class="section solution-section">
+            <div class="container">
+                <h2>NOTRE SOLUTION </h2>
+                <p class="solution-intro">LATEX+ : Application intelligente pour le suivi de la production à la livraison locale du latex naturel.</p>
+                <div class="solution-points">
+                    <p>Notre solution consiste à mettre en place une plateforme locale : </p>
+                    <ul>
+                        <li><p>permettant de noter la quantité de latex récolté, contrôler le rendement et suivre les performances des saigneurs.</p></li>
+                        <li><p>Permettant de suivre l’origine du latex, de la saignée jusqu’au point de collecte, pour garantir qualité et transparence.</p></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="section cta-section">
+            <div class="container">
+                <h2>CALL TO ACTION </h2>
+                <p>NOUS VOUS INCITONS A NOUS FAIRE CONFIANCE ET A CROIRE EN NOS COMPETENCES </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>DESIGN SPRINT UNIVERSITAIRE 2025 </p>
+        </div>
+    </footer>
+  <script>
+    const burgerMenu = document.querySelector('.burger-menu');
+    const navLinks = document.querySelector('.nav-links');
+
+    burgerMenu.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+</body>
+</html>
